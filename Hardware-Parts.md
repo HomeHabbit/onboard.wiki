@@ -2,7 +2,7 @@ Here are the needed hardware parts for the HomeHabbit Project.
 
 # Master
 ## PC
-_..._
+Linux on PC !!!
 ## Beaglebone/Raspberry
 _To be defined, Raspberry could be more powerful (900MHz 4-Core instead of 1Ghz 1-Core for the beaglebone)._
 
@@ -10,9 +10,12 @@ _To be defined, Raspberry could be more powerful (900MHz 4-Core instead of 1Ghz 
 ## Voice Capture/Recognition
 _..._
 ## Video Capture/Analysis
-_..._
+Possibilities:
+* IP-Cam
+* USB 1080p Cam
 ## Coffee Maker
-_..._
+* Coffee Maker
+* Relays/Transistors 
 ## Light Control
 _..._
 ## 220V Control
