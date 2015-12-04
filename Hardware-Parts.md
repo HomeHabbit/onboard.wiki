@@ -10,7 +10,7 @@ _To be defined, Raspberry could be more powerful (900MHz 4-Core instead of 1Ghz 
 ## Voice Capture/Recognition
 _..._
 ## Video Capture/Analysis
-Possibilities:
+Possibilities
 * IP-Cam
 * USB 1080p Cam
 ## Coffee Maker
@@ -21,7 +21,7 @@ _..._
 ## 220V Control
 _..._
 ## IR Control (TV...)
-Possibilities:
+Possibilities
 * IR LED?
 * Universal IR Module?
 ## Indoor Temperature Acquisition
