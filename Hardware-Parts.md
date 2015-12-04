@@ -18,4 +18,6 @@ _..._
 ## 220V Control
 _..._
 ## IR Control (TV...)
-_..._
+Possibilities:
+* IR LED?
+* Universal IR Module?
