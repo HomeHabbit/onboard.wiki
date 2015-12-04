@@ -16,8 +16,10 @@ Possibilities
 
 ## Coffee Maker
 * Coffee Maker
+http://www.fnac.com/Malongo-HR2737-70-Machine-Expresso-EK-OH-Noire/a5251278/w-4
 * Relays/Transistors 
 * Water Level Sensor
+http://fr.rs-online.com/web/p/interrupteurs-et-capteurs-de-niveau/0519242/
 
 ## Light Control
 _..._
