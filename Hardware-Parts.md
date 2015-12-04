@@ -17,6 +17,7 @@ Possibilities
 ## Coffee Maker
 * Coffee Maker
 * Relays/Transistors 
+* Water Level Sensor
 
 ## Light Control
 _..._
