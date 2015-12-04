@@ -13,9 +13,11 @@ _..._
 Possibilities
 * IP-Cam
 * USB 1080p Cam
+
 ## Coffee Maker
 * Coffee Maker
 * Relays/Transistors 
+
 ## Light Control
 _..._
 ## 220V Control
@@ -24,6 +26,7 @@ _..._
 Possibilities
 * IR LED?
 * Universal IR Module?
+
 ## Indoor Temperature Acquisition
 * TMP36 (Analog)?
 * Digital?
