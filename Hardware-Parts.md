@@ -24,3 +24,6 @@ _..._
 Possibilities:
 * IR LED?
 * Universal IR Module?
+## Indoor Temperature Acquisition
+* TMP36 (Analog)?
+* Digital?
