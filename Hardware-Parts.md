@@ -24,7 +24,8 @@ http://fr.rs-online.com/web/p/interrupteurs-et-capteurs-de-niveau/0519242/
 ## Light Control
 _..._
 ## 220V Control
-_..._
+* Chacon Plugs http://www.conrad.fr/ce/fr/product/091426/Set-3-prises-avec-telecommande-3-canaux-Chacon-54795
+
 ## IR Control (TV...)
 Possibilities
 * IR LED?
